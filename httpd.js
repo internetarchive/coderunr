@@ -2,7 +2,7 @@
 
 // import a deno std. minimal webserver capable of static file serving, that's been lightly modified
 // to _also_ be able to run JS code.
-import httpd from 'https://deno.land/x/httpd/mod.js'
+import httpd from 'https://esm.archive.org/gh/internetarchive/httpd/mod.js'
 
 import { warn } from 'https://av.archive.org/js/util/log.js'
 import { exe, esc } from 'https://av.archive.org/js/util/cmd.js'
